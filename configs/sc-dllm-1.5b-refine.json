@@ -1,0 +1,21 @@
+{
+  "global_batch": 256,
+  "max_grad_norm": 1,
+  "exact_ce_chunk_size": 128,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "weight_decay": 0,
+  "training_seed": 42,
+  "curriculum_seed": 426042,
+  "history_conditioning": "noisy",
+  "save_every": 250,
+  "parallel": "ddp",
+  "microbatch": 64,
+  "max_updates": 7000,
+  "d_fraction": 0.5,
+  "learning_rate": 5e-06,
+  "start_update": 6000
+}

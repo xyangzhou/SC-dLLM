@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sc-dllm"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.6", "transformers>=4.53.1,<5", "numpy", "einops"]
+
+[project.optional-dependencies]
+data = ["datasets"]
+
+[project.scripts]
+sc-dllm-train = "sc_dllm.train:main"
+sc-dllm-generate = "sc_dllm.generate:main"
+sc-dllm-pack = "sc_dllm.pack:main"
+
+[tool.setuptools.packages.find]
+include = ["sc_dllm*"]
+
+[tool.setuptools.package-data]
+"sc_dllm.vendor" = ["LICENSE"]
