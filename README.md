@@ -21,12 +21,12 @@
 
 </div>
 
-https://github.com/user-attachments/assets/3f2ad775-5f96-4428-959d-0d569a2eb8c1
+https://github.com/user-attachments/assets/7cc03bf6-ef8e-4663-89ab-ac226244164a
 
 <a id="paper"></a>
 
 > **Into the Continuum: Efficient Semi-Continuous Diffusion LLMs**<br>
-> Xinyang Zhou, Zigeng Cheng, Qi Li, Xinchao Wang<br>
+> Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang<br>
 > xML Lab, National University of Singapore, Singapore<br>
 
 ---
@@ -256,7 +256,7 @@ SC-dLLM builds on the Fast-dLLM v2 Qwen backbone. [Fast-dLLM v2](https://hugging
 ```bibtex
 @unpublished{zhou-scdllm,
   title  = {Into the Continuum: Efficient Semi-Continuous Diffusion {LLMs}},
-  author = {Zhou, Xinyang and Cheng, Zigeng and Li, Qi and Wang, Xinchao},
+  author = {Zhou, Xinyang and Chen, Zigeng and Li, Qi and Wang, Xinchao},
   note   = {Manuscript}
 }
 ```
