@@ -6,8 +6,8 @@
   <a href="LICENSE">
     <img alt="Apache 2.0" src="https://img.shields.io/badge/License-Apache-4E94CE.svg">
   </a>
-  <a href="#paper">
-    <img alt="Paper" src="https://img.shields.io/badge/Paper-Manuscript-darkred.svg">
+  <a href="https://arxiv.org/abs/2612.16310">
+    <img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv-darkred.svg">
   </a>
   <a href="https://huggingface.co/xyangzhou/SC-dLLM">
     <img alt="Models" src="https://img.shields.io/badge/HuggingFace-Models-FFB000.svg">
@@ -34,6 +34,8 @@ https://github.com/user-attachments/assets/7cc03bf6-ef8e-4663-89ab-ac226244164a
 <a id="updates"></a>
 
 ## ⭐ Updates
+
+- [Dec 11, 2026]: Our [Paper](https://arxiv.org/abs/2612.16310) is available on arXiv.
 
 - [Dec 10, 2026]: Our [Model](https://huggingface.co/xyangzhou/SC-dLLM) and [Training Set](https://huggingface.co/datasets/xyangzhou/SC-dLLM-Train) is available on Hugging Face.
 
@@ -257,6 +259,10 @@ SC-dLLM builds on the Fast-dLLM v2 Qwen backbone. [Fast-dLLM v2](https://hugging
 @unpublished{zhou-scdllm,
   title  = {Into the Continuum: Efficient Semi-Continuous Diffusion {LLMs}},
   author = {Zhou, Xinyang and Chen, Zigeng and Li, Qi and Wang, Xinchao},
-  note   = {Manuscript}
+  year          = {2026},
+  eprint        = {2612.16310},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.16310}
 }
 ```
